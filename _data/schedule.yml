@@ -1,0 +1,8 @@
+# Add one item per confirmed schedule entry. Times should include the local timezone.
+# Example (replace with confirmed details):
+# - date: "YYYY-MM-DD"
+#   start: "10:00"
+#   end: "10:45"
+#   title: "Session title"
+#   location: "Room name"
+[]

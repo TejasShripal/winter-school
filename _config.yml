@@ -1,0 +1,72 @@
+title: Winter Conference
+description: Official information for the Winter Conference.
+url: ""
+baseurl: ""
+lang: en
+markdown: kramdown
+timezone: Europe/Berlin
+
+# The conference theme is loaded from GitHub at build time.
+remote_theme: "DigitaleGesellschaft/jekyll-theme-conference@v4.0.2"
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+# The theme expects these collections, even when talks and speakers are not used.
+collections:
+  talks:
+    output: true
+    permalink: /:collection/:title/
+  speakers:
+    output: true
+    permalink: /:collection/:title/
+  rooms:
+    output: true
+    permalink: /:collection/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
+  - scope:
+      path: ""
+      type: speakers
+    values:
+      layout: speaker
+  - scope:
+      path: ""
+      type: rooms
+    values:
+      layout: room
+  - scope:
+      path: ""
+    values:
+      layout: info
+
+conference:
+  lang: en
+  show_errors: false
+  navigation:
+    links:
+      - name: Itinerary
+        relative_url: /itinerary/
+      - name: Venue
+        relative_url: /venue/
+      - name: Stay
+        relative_url: /accommodation/
+      - name: Transport
+        relative_url: /transport/
+      - name: Practical info
+        relative_url: /practical-information/
+      - name: FAQ
+        relative_url: /faq/
+      - name: Contact
+        relative_url: /contact/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

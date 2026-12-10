@@ -1,0 +1,7 @@
+# Add accommodation only after details have been confirmed by the organisers.
+# Example (replace with verified information):
+# - name: "Hotel name"
+#   url: "https://example.org/"
+#   address: "Street and city"
+#   notes: "Conference rate or booking details"
+[]

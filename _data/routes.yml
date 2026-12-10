@@ -1,0 +1,7 @@
+# Add verified S-Bahn/U-Bahn directions from a named starting point to the venue.
+# Example (replace with confirmed information):
+# - from: "Starting station"
+#   line: "Line number/name"
+#   to: "Destination station"
+#   details: "Transfer, exit, or walking directions"
+[]
